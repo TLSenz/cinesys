@@ -1,0 +1,23 @@
+[package]
+name = "cinesys"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "cinesysBin"
+path = "src/main.rs"
+
+[lib]
+name = "cinesysLib"
+edition = "2024"
+path = "src/lib.rs"
+
+[dependencies]
+tokio = "1.48.0"
+sqlx = "0.9.0-alpha.1"
+axum = "0.8.7"
+
+
+[dev-dependencies]
+reqwest = "0.12.25"
+
